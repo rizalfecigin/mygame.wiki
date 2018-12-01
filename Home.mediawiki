@@ -1,0 +1,2 @@
+Welcome to the mygame wiki!<br>
+<p>Fisika adalah topik hangat dalam game komputer. Tidak ada game aksi yang bisa menghidupi diri sendiri tanpa mesin fisika yang bagus, dan trennya dengan cepat menyebar ke genre lain, termasuk permainan strategi dan teka-teki. Pertumbuhan ini sebagian besar didorong oleh perusahaan middleware yang menawarkan simulasi fisika bertenaga tinggi. Banyak permainan profil tinggi menampilkan mesin fisika komersial</p>
